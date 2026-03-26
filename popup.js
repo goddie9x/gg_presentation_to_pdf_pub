@@ -1,0 +1,1 @@
+document.getElementById("convertBtn").addEventListener("click",(async()=>{let[e]=await chrome.tabs.query({active:!0,currentWindow:!0});const t=e.url.match(/\/presentation\/d\/(?:e\/)?([a-zA-Z0-9_-]+)/);if(t&&t[1]){const e=`https://docs.google.com/presentation/d/e/${t[1]}/htmlpresent`;chrome.tabs.create({url:e})}else alert("Vui lòng mở một trang Google Slides trước!")}));
