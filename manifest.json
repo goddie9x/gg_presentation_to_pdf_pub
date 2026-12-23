@@ -1,9 +1,11 @@
 {
   "manifest_version": 3,
   "name": "GSlide PDF Pro",
-  "version": "1.0",
+  "version": "1.0.1",
   "description": "Chuyển đổi Google Slides sang PDF chất lượng cao",
-  "permissions": ["activeTab", "scripting"],
+  "permissions": [
+    "activeTab"
+  ],
   "action": {
     "default_popup": "popup.html"
   },
@@ -15,8 +17,14 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://docs.google.com/presentation/d/*/htmlpresent*"],
-      "js": ["libs/jspdf.umd.min.js", "libs/modern-screenshot.js", "content.js"]
+      "matches": [
+        "https://docs.google.com/presentation/d/*/htmlpresent*"
+      ],
+      "js": [
+        "libs/jspdf.umd.min.js",
+        "libs/modern-screenshot.js",
+        "content.js"
+      ]
     }
   ]
 }
